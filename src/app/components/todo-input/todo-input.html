@@ -1,0 +1,16 @@
+<div class="mb-3">
+  <div class="row">
+    <div class="col-9">
+      <input
+        type="text"
+        class="form-control"
+        placeholder="Enter a new task"
+        [(ngModel)]="todoText"
+        (keyup.enter)="onAddTodo()"
+      />
+    </div>
+    <div class="col-3">
+      <button class="btn btn-success w-100" (click)="onAddTodo()">Add</button>
+    </div>
+  </div>
+</div>
